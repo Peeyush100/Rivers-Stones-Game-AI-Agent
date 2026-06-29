@@ -240,6 +240,7 @@ Where `n` = stones already in scoring area, `m` = stones that can reach scoring 
 
 ---
 
+
 ## 🗒️ Board ASCII Legend (CLI mode)
 
 ```
